@@ -26,3 +26,14 @@ python problems/p2_binary_search.py
 python problems/p3_digit_sum.py
 
 python problems/p4_pair_count.py
+## Project Testing
+
+All programs should be tested with normal inputs,
+edge cases, and invalid inputs.
+
+### Testing Checklist
+- Check empty input.
+- Check single-element input.
+- Check large input.
+- Verify expected output.
+- Test boundary conditions.
